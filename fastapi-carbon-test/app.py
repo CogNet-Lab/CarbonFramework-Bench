@@ -9,6 +9,8 @@ import os
 import uvicorn
 import httpx
 
+import utils.transport
+import utils.session
 # Environment variables with defaults
 DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://postgres:1234@db:5432/mydb")
 EXTERNAL_API_URL = os.getenv("EXTERNAL_URL", "https://api.open-meteo.com/v1/forecast")
